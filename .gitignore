@@ -1,0 +1,5 @@
+.DS_Store
+build/
+*.dSYM
+*.tmp
+RESEARCH_AND_DECISIONS.md
